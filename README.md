@@ -1,5 +1,5 @@
 # Long Security Spring Boot Starter
-Spring Boot 权限控制库
+被精神分裂症（树苗嫁接）开发的 Spring Boot 权限控制库
 
 # 使用步骤
 1. 实现 SecurityUser 和 SecuritySessionProvider 接口，将实现类注入 Spring 容器
